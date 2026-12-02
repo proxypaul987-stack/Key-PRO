@@ -1,0 +1,6 @@
+{
+  "name": "Key PRO",
+  "description": "Super-fast, lightweight Bangla & English keyboard with Phonetic typing, Voice typing, Themes, Emoji Kitchen, Stickers, GIPHY, and 6-hour Clipboard history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

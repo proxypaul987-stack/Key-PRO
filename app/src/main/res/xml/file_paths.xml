@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="ime_media"
+        path="ime_media/" />
+    <files-path
+        name="custom_stickers"
+        path="custom_stickers/" />
+</paths>

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Key PRO</string>
+    <string name="ime_service_label">Key PRO</string>
+    <string name="subtype_en_us">English (US)</string>
+    <string name="subtype_bn_phonetic">বাংলা (Phonetic)</string>
+    <string name="subtype_bn_direct">বাংলা (Direct)</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_themes">Themes</string>
+    <string name="nav_phonetic">Phonetic</string>
+    <string name="nav_clipboard">Clipboard</string>
+    <string name="setup_title">Setup Key PRO</string>
+    <string name="step_enable_title">1. Enable Key PRO</string>
+    <string name="step_enable_desc">Turn on Key PRO in Android On-screen Keyboard settings.</string>
+    <string name="step_select_title">2. Select Key PRO</string>
+    <string name="step_select_desc">Switch your active input method to Key PRO.</string>
+    <string name="step_mic_title">3. Voice Typing Permission</string>
+    <string name="step_mic_desc">Allow microphone access to use device speech recognition.</string>
+    <string name="test_pad_title">Live Keyboard Test Pad</string>
+    <string name="test_pad_hint">Type here to test Bangla Phonetic, English, Voice, Emoji Kitchen, Stickers &amp; GIFs...</string>
+</resources>
